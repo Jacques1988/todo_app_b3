@@ -12,12 +12,7 @@ img {
 }
 
 
-.teaser {
-    font-family: 'Helvetica';
-    font-size: 3rem;
-    text-shadow: 0 10px 20px grey;
-    color: #043886;
-}
+
 
 @media (max-width:768px) {
     :host {
@@ -27,12 +22,5 @@ img {
 
     img {
         display: none;
-    }
-}
-
-
-@media (max-width:500px) {
-    .teaser {
-        font-size: 2rem;
     }
 }
