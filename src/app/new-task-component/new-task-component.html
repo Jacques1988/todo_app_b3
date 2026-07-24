@@ -2,7 +2,7 @@
   <app-teaser [text]="'Add a new task'"></app-teaser>
 
   <div class="input-container">
-    <input type="text" placeholder="Add a new Task" />
-    <app-button [text]="'Add'"></app-button>
+    <input #taskInput type="text" placeholder="Add a new Task" />
+    <app-button (click)="addNewTask()" [text]="'Add'"></app-button>
   </div>
 </div>
