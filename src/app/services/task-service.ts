@@ -22,4 +22,13 @@ export class TaskService {
     };
     this.taskList.push(newTask);
   }
+
+  updateTask(todo: TaskInterface) {
+    this.taskList.map((task) => {
+      if (task.id === todo.id) {
+        return todo;
+      }
+      return task;
+    });
+  }
 }
