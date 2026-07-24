@@ -1,6 +1,10 @@
 <li class="list-group-element">
   <div class="checkbox-container">
-    <input type="checkbox" />
+    <input
+      [checked]="task().checked"
+      type="checkbox"
+      (change)="toggleTaskStatus()"
+    />
   </div>
   <div class="task-text">{{ task().name }}</div>
   <div class="task-status">{{ task().status }}</div>
