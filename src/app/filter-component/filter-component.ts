@@ -1,6 +1,7 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { Teaser } from '../shared/components/teaser/teaser';
 import { Button } from '../shared/components/button/button';
+import { TaskService } from '../services/task-service';
 
 @Component({
   selector: 'app-filter-component',
@@ -8,4 +9,6 @@ import { Button } from '../shared/components/button/button';
   templateUrl: './filter-component.html',
   styleUrl: './filter-component.css',
 })
-export class FilterComponent {}
+export class FilterComponent {
+  taskService = inject(TaskService);
+}
