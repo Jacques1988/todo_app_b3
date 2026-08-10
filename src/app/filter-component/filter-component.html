@@ -1,8 +1,17 @@
 <div class="section-container">
   <app-teaser [text]="'Filter Controls'"></app-teaser>
   <div class="button-container">
-    <app-button [text]="'All Tasks'"></app-button>
-    <app-button [text]="'Completed'"></app-button>
-    <app-button [text]="'Incomplete'"></app-button>
+    <app-button
+      [text]="'All Tasks'"
+      (click)="taskService.getAllTasks()"
+    ></app-button>
+    <app-button
+      [text]="'Completed'"
+      (click)="taskService.getCompletedTasks()"
+    ></app-button>
+    <app-button
+      [text]="'Incomplete'"
+      (click)="taskService.getIncompletedTasks()"
+    ></app-button>
   </div>
 </div>

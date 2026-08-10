@@ -10,6 +10,7 @@ export class TaskService {
   tasks = signal<TaskInterface[]>(this.taskList);
 
   getAllTasks() {
+    this.tasks.set(this.taskList);
     return this.tasks;
   }
 
@@ -30,5 +31,19 @@ export class TaskService {
       }
       return task;
     });
+  }
+
+  getCompletedTasks() {
+    const completedTasks = this.tasks().filter(
+      (task) => task.status === 'complete',
+    );
+    this.tasks.set(completedTasks);
+  }
+
+  getIncompletedTasks() {
+    const incompletedTasks = this.tasks().filter(
+      (task) => task.status === 'incomplete',
+    );
+    this.tasks.set(incompletedTasks);
   }
 }
