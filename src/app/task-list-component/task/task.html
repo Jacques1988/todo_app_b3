@@ -6,6 +6,8 @@
       (change)="toggleTaskStatus()"
     />
   </div>
-  <div class="task-text">{{ task().name }}</div>
+  <div [class.strokethrough]="task().checked" class="task-text">
+    {{ task().name }}
+  </div>
   <div class="task-status">{{ task().status }}</div>
 </li>
